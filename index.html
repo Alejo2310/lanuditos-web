@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanuditos S.A - Productos para Mascotas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo-menu">
+                <div class="logo">
+                    <img src="logo.png" alt="Logo Lanuditos S.A" class="logo-img">
+                    <h1>LANUDITOS S.A</h1>
+                </div>
+                <nav class="navbar">
+                    <a href="#inicio">INICIO</a>
+                    <a href="#nosotros">NOSOTROS</a>
+                    <a href="#productos">PRODUCTOS</a>
+                    <a href="#contacto">CONTACTO</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="banner-container">
+            <img src="banner.jpg" alt="Mascotas felices" class="banner-img">
+            <div class="hero-content">
+                <h2>Tu mascota merece lo mejor</h2>
+                <p>Lanuditos ofrece productos únicos que satisfacen las necesidades de cada mascota.</p>
+                <div class="btn-container">
+                    <a href="#nosotros" class="btn">Saber más</a>
+                    <a href="#productos" class="btn btn-secondary">Ver productos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2>NOSOTROS</h2>
+            <p class="nosotros-intro">La esencia de Lanuditos</p>
+
+            <div class="objetivos-destacados">
+                <h3>Objetivos</h3>
+                <p>Ser la marca favorita de los dueños de mascotas en Colombia, ofreciendo productos de calidad hechos con amor, que hagan felices a los animalitos y a sus familias, y que además cuiden el planeta.</p>
+            </div>
+
+            <div class="mision-vision">
+                <div class="mv-card">
+                    <h4>Misión</h4>
+                    <p>Ofrecer productos personalizados de alta calidad para mascotas, fortaleciendo el vínculo emocional con sus dueños, mientras promovemos prácticas sostenibles y el bienestar animal.</p>
+                </div>
+                <div class="mv-card">
+                    <h4>Visión</h4>
+                    <p>Ser la marca líder en Colombia en productos personalizados para mascotas, reconocida por nuestra innovación, calidad y compromiso con la sostenibilidad y el bienestar animal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2>Nuestros Productos</h2>
+            <p class="section-intro">Diseños pensados para la comodidad de tu mascota</p>
+
+            <div class="producto">
+                <h3>Cama acolchada</h3>
+                <p>Suave y cálida, ideal para perros pequeños.</p>
+                <div class="carrusel">
+                    <img src="camas1.jpg" alt="Cama 1">
+                    <img src="camas2.jpg" alt="Cama 2">
+                    <img src="camas3.jpg" alt="Cama 3">
+                    <img src="camas4.jpg" alt="Cama 4">
+                </div>
+            </div>
+
+            <div class="producto">
+                <h3>Cobija personalizada</h3>
+                <p>Con el nombre de tu mascota bordado.</p>
+                <div class="carrusel">
+                    <img src="cobijas1.jpg" alt="Cobija 1">
+                    <img src="cobijas2.jpg" alt="Cobija 2">
+                    <img src="cobijas3.jpg" alt="Cobija 3">
+                    <img src="cobijas4.jpg" alt="Cobija 4">
+                </div>
+            </div>
+
+            <div class="producto">
+                <h3>Almohada ortopédica</h3>
+                <p>Para el descanso de mascotas mayores.</p>
+                <div class="carrusel">
+                    <img src="almohadas1.jpg" alt="Almohada 1">
+                    <img src="almohadas2.jpg" alt="Almohada 2">
+                    <img src="almohadas3.jpg" alt="Almohada 3">
+                    <img src="almohadas4.jpg" alt="Almohada 4">
+                </div>
+            </div>
+
+            <div class="producto">
+                <h3>Juguete ecológico</h3>
+                <p>Hecho con retazos de tela reciclada.</p>
+                <div class="carrusel">
+                    <img src="juguetes1.jpg" alt="Juguete 1">
+                    <img src="juguetes2.jpg" alt="Juguete 2">
+                    <img src="juguetes3.jpg" alt="Juguete 3">
+                    <img src="juguetes4.jpg" alt="Juguete 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-seccion">
+        <div class="container">
+            <h2>CONTACTO</h2>
+            <div class="contacto-info">
+                <p><strong>Teléfono:</strong> +57 305 4590699</p>
+                <p><strong>Email:</strong> jamp020723la@gmail.com</p>
+                <p><strong>Dirección:</strong> Pereira, Risaralda (Pedidos Virtuales)</p>
+            </div>
+
+            <!-- FORMULARIO DE CONTACTO (AHORA SÍ EN EL LUGAR CORRECTO) -->
+            <h3>Escríbenos</h3>
+            <form action="mailto:jamp020723la@gmail.com" method="post" enctype="text/plain" class="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="300 123 4567">
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-form">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lanuditos S.A. - Todos los derechos reservados</p>
+            <p>Productos hechos con amor para tus mascotas</p>
+            <p class="contacto">Desarrollado por: Alejandro Melo</p>
+        </div>
+    </footer>
+</body>
+</html>
